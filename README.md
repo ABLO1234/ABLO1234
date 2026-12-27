@@ -66,7 +66,7 @@ Mon parcours associe une formation en économie quantitative et en statistique �
 
 ## Certifications
 
-Banque mondiale — recherche de terrain et évaluation de projet (2025), Data Visualization (2026) · IDEP — modélisation macroéconomique (2025) · Data Analytics Bootcamp (Power BI, Tableau, SQL, 2025) · Udemy — Python, Machine Learning et SQL (2024).
+Deloitte — Data Analytics · Banque mondiale — recherche de terrain et évaluation de projet (2025), Data Visualization (2026) · IDEP — modélisation macroéconomique (2025) · Data Analytics Bootcamp (Power BI, Tableau, SQL, 2025) · Udemy — Python, Machine Learning et SQL (2024).
 
 ---
 
